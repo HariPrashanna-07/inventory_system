@@ -1,0 +1,7 @@
+com\example\inventory\controller\ItemController.class
+com\example\inventory\InventoryManagementApplication.class
+com\example\inventory\repository\ItemRepository.class
+com\example\inventory\service\ItemService.class
+com\example\inventory\model\Item.class
+com\example\inventory\exception\ResourceNotFoundException.class
+com\example\inventory\exception\GlobalExceptionHandler.class
